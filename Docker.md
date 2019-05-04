@@ -23,7 +23,19 @@ To obtain the IP address of a container running, it is possible to execute
 
 `docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' name_of_app`
 
-## Memos
+# Memos
+
+## Listing
+
+### Listing images
+
+`docker images`
+
+### Listing containers
+
+`docker ps` 
+
+## Killing an application and removing containers/images
 
 ### Killing images entirely 
 
