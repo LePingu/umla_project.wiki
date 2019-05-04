@@ -1,4 +1,4 @@
-### Successfully building an application in Docker
+# Successfully building an application in Docker
 
 ## Building the application
 
@@ -20,14 +20,14 @@ To obtain the IP address of a container running, it is possible to execute
 
 ## Memos
 
-# Killing images entirely 
+### Killing images entirely 
 
 docker kill $(docker ps -q)
 
-# Delete stopped containers
+### Delete stopped containers
 
 docker rm $(docker ps -a -q)
 
-# Delete images
+### Delete images
 
 docker rmi $(docker images -q)
