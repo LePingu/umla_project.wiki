@@ -35,6 +35,13 @@ To obtain the IP address of a container running, it is possible to execute
 
 `docker ps` 
 
+## Running an application 
+
+### React application 
+
+
+`docker run -it -v ${pwd}:/docker_directory -v /docker_directory/node_modules -p port_host:port_container image_to_run`
+
 ## Killing an application and removing containers/images
 
 ### Killing images entirely 
