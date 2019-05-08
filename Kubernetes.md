@@ -14,6 +14,20 @@ It can also be contained in the authorised_keys file which would then need to be
 
 ## Create a cluster
 
-`kops create cluster --state "s3://cluster_name.my_dns.fr" --zones "zone1,zone2" --master-count 3 --master-size=t2.micro --node-count 2 --node-size=t2.micro --name my_name.com --yes`
+`kops create cluster --state "s3://cluster_name.my_dns.fr" --zones "zone1,zone2" --master-count 3 --master-size=t2.micro --node-count 2 --node-size=t2.micro --name my_name.fr --yes`
 
 The `--yes` flag specifies the deployment right after the creation of the cluster
+
+## Validation of cluster 
+ 
+Once it is created, it is possible best practice to verity the validity of the clusters with the following 
+kops validate cluster --state "s3://cluster_name.my_dns.fr" --name my_name.fr`
+
+## Observe nodes created
+
+`kubectl get nodes`
+
+## Delete the cluster created
+
+`kops delete cluster --name umla.fr --state "s3://umla-cluster.umla.fr" --yes`
+
