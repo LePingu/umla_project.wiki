@@ -10,6 +10,14 @@
 To Ensure the SSH public keys are stored in a file called id_rsa, run the `ssh-keygen` in the console
 It can also be contained in the authorised_keys file which would then need to be copied in a id_rsa.
 
+# Tools for YAML Manifest creation
+
+## Kompose
+
+Kompose lets you create yaml manifest files for Kubernetes once the Docker-compose file is set
+
+- Make sure the ports are written in full digits and no references are left behind
+
 # AWS set up of cluster
 
 ## Create a cluster
@@ -30,4 +38,3 @@ kops validate cluster --state "s3://cluster_name.my_dns.fr" --name my_name.fr`
 ## Delete the cluster created
 
 `kops delete cluster --name umla.fr --state "s3://umla-cluster.umla.fr" --yes`
-
