@@ -46,12 +46,12 @@ To obtain the IP address of a container running, it is possible to execute
 
 ### Killing images entirely 
 
-docker kill $(docker ps -q)
+`docker kill $(docker ps -q)`
 
 ### Delete stopped containers
 
-docker rm $(docker ps -a -q)
+`docker rm $(docker ps -a -q)`
 
 ### Delete images
 
-docker rmi $(docker images -q)
+`docker rmi $(docker images -q)`
